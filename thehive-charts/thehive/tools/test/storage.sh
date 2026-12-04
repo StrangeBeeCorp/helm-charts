@@ -52,7 +52,7 @@ setup_test_dir() {
 }
 
 setup_port_forward() {
-  if curl -s -o /dev/null -w '%{http_code}' "${THEHIVE_URL}/api/status" 2>/dev/null | grep -q "200"; then
+  if curl -s -o /dev/null -w '%{http_code}' "${THEHIVE_URL}/api/v1/status/public" 2>/dev/null | grep -q "200"; then
     info "TheHive already reachable at ${THEHIVE_URL}, skipping port-forward"
     return 0
   fi
