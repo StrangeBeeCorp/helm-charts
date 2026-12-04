@@ -50,7 +50,7 @@ spec:
           
           # Test HTTP endpoint
           retry_curl \
-            "http://${SERVICE_NAME}:{{ .Values.thehive.service.port }}/api/status" \
+            "http://${SERVICE_NAME}:{{ .Values.thehive.service.port }}/api/v1/status/public" \
             "HTTP endpoint on port {{ .Values.thehive.service.port }}"
           
           {{- if .Values.thehive.monitoring.enabled }}

@@ -1,3 +1,7 @@
+## 2.1.4
+
+- Probe TheHive on `/api/v1/status/public` instead of the deprecated `/api/status`, which logged a deprecation warning on every liveness and readiness check. The Helm test and the smoke and storage test scripts use the same endpoint [#182](https://github.com/StrangeBeeCorp/helm-charts/issues/182)
+
 ## 2.1.3
 
 - Update TheHive to v6.0.0-3 [#181](https://github.com/StrangeBeeCorp/helm-charts/pull/181)

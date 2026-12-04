@@ -172,7 +172,7 @@ spec:
           {{- if .Values.thehive.livenessProbe.enabled }}
           livenessProbe:
             httpGet:
-              path: /api/status
+              path: /api/v1/status/public
               port: http
             initialDelaySeconds: {{ .Values.thehive.livenessProbe.initialDelaySeconds }}
             periodSeconds: {{ .Values.thehive.livenessProbe.periodSeconds }}
@@ -182,7 +182,7 @@ spec:
           {{- if .Values.thehive.readinessProbe.enabled }}
           readinessProbe:
             httpGet:
-              path: /api/status
+              path: /api/v1/status/public
               port: http
             initialDelaySeconds: {{ .Values.thehive.readinessProbe.initialDelaySeconds }}
             periodSeconds: {{ .Values.thehive.readinessProbe.periodSeconds }}
