@@ -2501,6 +2501,53 @@ entries:
           url: https://strangebee.com/contact-strangebee/
     apiVersion: v2
     appVersion: 6.0.0-1
+    created: "2026-12-08T20:30:44.746949775Z"
+    dependencies:
+    - condition: temporal.enabled
+      name: temporal
+      repository: https://temporalio.github.io/helm-charts
+      version: 1.9.0
+    description: TheHive Flow — TheHive Orchestration engine, running playbooks as
+      durable Temporal workflows.
+    digest: ff31c25b9f996aec533d020557df73eb483e71f79a796acf7e35fb73aeae650a
+    home: https://strangebee.com/thehive/
+    icon: https://strangebeecorp.github.io/helm-charts/assets/thehive-icon.svg
+    keywords:
+    - thehive
+    - thehive-flow
+    - soar
+    - security
+    - orchestration
+    - playbooks
+    - strangebee
+    kubeVersion: '>=1.29.0-0'
+    maintainers:
+    - name: StrangeBee
+      url: https://strangebee.com/
+    name: thehive-flow
+    sources:
+    - https://github.com/StrangeBeeCorp/helm-charts/tree/main/thehive-charts/thehive-flow
+    type: application
+    urls:
+    - https://github.com/StrangeBeeCorp/helm-charts/releases/download/thehive-flow-1.0.2/thehive-flow-1.0.2.tgz
+    version: 1.0.2
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/images: |
+        - name: thehive-flow
+          image: strangebee/thehive-flow:6.0.0-1
+          whitelisted: true
+        - name: thehive-flow-assistant
+          image: strangebee/thehive-flow-assistant:6.0.0-1
+          whitelisted: true
+      artifacthub.io/license: AGPL-3.0-or-later
+      artifacthub.io/links: |
+        - name: source
+          url: https://github.com/StrangeBeeCorp/helm-charts/tree/main/thehive-charts/thehive-flow
+        - name: support
+          url: https://strangebee.com/contact-strangebee/
+    apiVersion: v2
+    appVersion: 6.0.0-1
     created: "2026-11-10T07:41:50.204292425Z"
     dependencies:
     - condition: temporal.enabled
@@ -2578,4 +2625,4 @@ entries:
     urls:
     - https://github.com/StrangeBeeCorp/helm-charts/releases/download/thehive-flow-1.0.0/thehive-flow-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-04T16:01:43.877978668Z"
+generated: "2026-12-08T20:30:44.747005288Z"
