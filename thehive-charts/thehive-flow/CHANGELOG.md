@@ -2,6 +2,11 @@
 
 - Nothing yet
 
+## 1.0.2
+
+- Update the Temporal subchart to 1.9.0 [#185](https://github.com/StrangeBeeCorp/helm-charts/pull/185)
+- Update the Temporal admin-tools image to 1.32.3 [#184](https://github.com/StrangeBeeCorp/helm-charts/pull/184)
+
 ## 1.0.1
 
 - Update the Temporal subchart to 1.8.0 [#175](https://github.com/StrangeBeeCorp/helm-charts/pull/175)
