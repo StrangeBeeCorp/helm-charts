@@ -302,7 +302,7 @@ temporalReadiness:
     # -- Admin-tools image (ships the `temporal` CLI). Pin to match your Temporal server version.
     repository: docker.io/temporalio/admin-tools
     # -- Image tag.
-    tag: "1.32.3@sha256:3543f8b37ea077e2a220e56644ddb87024ad1b4311d217de57faed0b49ef40d5"
+    tag: "1.33.0@sha256:6a92ffde3fd4d949204e3216b0c749bcc536b2902ec808ea665059762fcca27f"
     # -- Image pull policy.
     pullPolicy: IfNotPresent
   # -- Temporal namespace to wait for (the namespace TheHive Flow uses).
