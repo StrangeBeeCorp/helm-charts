@@ -2,6 +2,11 @@
 
 - Nothing yet
 
+## 1.1.0
+
+- Update the Temporal subchart to 1.10.0, which moves Temporal server from 1.32.3 to 1.33.0. The pre-upgrade schema job applies the Visibility schema update that 1.33.0 requires [#188](https://github.com/StrangeBeeCorp/helm-charts/pull/188)
+- Update the Temporal admin-tools image to 1.33.0 [#187](https://github.com/StrangeBeeCorp/helm-charts/pull/187)
+
 ## 1.0.2
 
 - Update the Temporal subchart to 1.9.0 [#185](https://github.com/StrangeBeeCorp/helm-charts/pull/185)
